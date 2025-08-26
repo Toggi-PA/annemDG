@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ff6b6b" />
+  <title>İyi ki Doğdun Anne!</title>
+  <meta name="description" content="Anne için dijital anı defteri: fotoğraflar ve içten notlar." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <h1 class="gradient-text">İyi ki Doğdun Anne!</h1>
+      <p class="subtitle">Bu site, senin için sevgiyle kodlandı. 💖</p>
+      <div class="cta">
+        <a href="#gallery" class="btn primary">Anı Galerisi</a>
+        <button id="surpriseBtn" class="btn ghost">Sürpriz ✨</button>
+      </div>
+      <div class="signature">— Tolga</div>
+    </div>
+    <div class="floating-shapes" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Alıntı bölümü: Başlık yok, sadece içerik -->
+    <section id="quote" class="section">
+      <div class="container">
+        <p id="randomQuote" class="quote-block"></p>
+      </div>
+    </section>
+
+    <section id="gallery" class="section alt">
+      <div class="container">
+        <h2>Anı Galerisi</h2>
+        <div id="galleryGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="letter" class="section alt">
+      <div class="container">
+        <h2>Mini Mektup</h2>
+        <article class="letter">
+            <p>Her düştüğümde elimden tuttun, her güldüğümde en çok sen sevindin. Biliyorum, dünyada bana en çok inanan kişi hep sen oldun. Bazen kavga edip tartışsakta sen benim sığındığım limansın</p>
+            <p> Tüm sevgimle, iyi ki varsın annem.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Fotoğraf büyütme">
+    <button class="lightbox-close" aria-label="Kapat">&times;</button>
+    <button class="lightbox-prev" aria-label="Önceki">&#10094;</button>
+    <img id="lightboxImg" alt="Büyütülmüş fotoğraf" />
+    <button class="lightbox-next" aria-label="Sonraki">&#10095;</button>
+    <div id="lightboxCaption" class="caption" aria-live="polite"></div>
+  </div>
+
+  <footer class="footer">
+    <div class="container small">
+      <p>Sevgiyle hazırlandı • <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
